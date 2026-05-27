@@ -1,4 +1,4 @@
-# ai-vibecoding-app-base44
+# DayFlow
 AI vibecoded apps for Arathi Seshan using Base44
 
 # Quick Day Flow Plan
